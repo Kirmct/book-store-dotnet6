@@ -29,7 +29,12 @@ BookStoreApp.Infra.Data.Ioc  dependency injection
 
 ## How to run
 
-1. Set `ConnectionStrings:Default` in `BookStoreApp.Api/appsettings.json`.
+1. Set the connection string with an environment variable (the config file only holds the placeholder `YOUR_PASSWORD`):
+
+```bash
+export ConnectionStrings__Default="Server=127.0.0.1;Port=5433;Database=dbbooks;User Id=postgres;Password=<your password>;"
+```
+
 2. Create the database and start the API:
 
 ```bash
